@@ -6,7 +6,7 @@ Curso del [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 
 * **Título**: Diseño de sistemas digitales en Verilog usando FPGAs Libres
 * **Repositorio**: [Diseño de sistemas digitales en Verilog usando FPGAs Libres](https://github.com/Obijuan/CTIF-Madrid-2018-FPGAs-Libres)
-* [Descripción del curso](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/freeCad_febrero_2018.pdf) (PDF) 
+* [Descripción del curso](https://github.com/Obijuan/CTIF-Madrid-2018-FPGAs-Libres/raw/master/FPGAs-libres-Mayo-2018.pdf) (PDF) 
 * [Acceso al curso en Aula Virtual del CTIF Madrid capital](https://aulavirtual32.educa.madrid.org/ctif.madridcapital/login/index.php)
 * **Organiza**: [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 * **LUGAR**: [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/). Calle del Limonero, 28. Metro línea 1, Valdeacederas
