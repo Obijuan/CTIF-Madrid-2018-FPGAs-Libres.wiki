@@ -7,31 +7,22 @@ Curso del [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 * **Título**: Diseño de sistemas digitales en Verilog usando FPGAs Libres
 * **Repositorio**: [Diseño de sistemas digitales en Verilog usando FPGAs Libres](https://github.com/Obijuan/CTIF-Madrid-2018-FPGAs-Libres)
 * [Descripción del curso](https://github.com/Obijuan/CTIF-Madrid-2018-FPGAs-Libres/raw/master/FPGAs-libres-Mayo-2018.pdf) (PDF) 
-* [Acceso al curso en Aula Virtual del CTIF Madrid capital](https://aulavirtual32.educa.madrid.org/ctif.madridcapital/login/index.php)
+* [Acceso al curso en Aula Virtual del CTIF Madrid capital](https://aulavirtual32.educa.madrid.org/ctif.madridcapital/course/view.php?id=843)
 * **Organiza**: [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 * **LUGAR**: [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/). Calle del Limonero, 28. Metro línea 1, Valdeacederas
 * **Formador**: [Juan González Gómez](https://github.com/Obijuan)
-* **INICIO DE ACTIVIDAD**: Martes, 06 Febrero 2018
-* **FIN DE ACTIVIDAD**: Martes, 27 Febrero 2018
-* **FECHAS/HORARIO**: 6, 8, 13, 20, 22 y 27 de febrero (Martes y jueves de 16:30 a 20:00)
-* **Total horas curso**: 50
+* **INICIO DE ACTIVIDAD**: Martes, 08 de Mayo de 2018
+* **FIN DE ACTIVIDAD**: Martes, 29 de Mayo de 2018
+* **FECHAS/HORARIO**: 8, 10, 17, 22, 24 y 29 de febrero (Martes y jueves de 16:30 a 20:00)
+* **Total horas curso**: 21
 * **Total horas presenciales**: 21
 
 ## Resumen
 
-Aprender a manejar la **herramienta libre** de diseño 3D **FreeCAD**, haciendo énfasis en su aplicación para la **impresión 3D**
 
-Utilizaremos la **última versión** de FreeCAD, que está a punto de salir: la **0.17**
 
 ## Fotos
 
-* No están todos los participates. En total había 24
-
-![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/Home/Foto-1.jpg)
-
-![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/Home/Foto-2.jpg)
-
-* [Fotos en máxima resolución en este albun en Google Photo](https://photos.app.goo.gl/og4OmJfHsPynEkRz2)
 
 ## Sobre el formador
 
