@@ -19,9 +19,7 @@ Curso del [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 
 ## Resumen
 
-
-
-## Fotos
+Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a diseñar **sistemas digitales**  desde cero, usando la herramienta libre **Icestudio** y sintetizando los circuitos en la placa **Icezum Alhambra**, que lleva una **FPGA libre**. Se utiliza un enfoque **maker**, haciendo circuitos que integran sensores y actuadores para controlar **robots educativos**
 
 
 ## Sobre el formador
