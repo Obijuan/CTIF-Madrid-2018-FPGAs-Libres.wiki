@@ -12,10 +12,8 @@
   * FPGAs libres
   * Lenguajes HDL
 
-* [Tutorial 2: Instalación de Icestudio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!)
-
-3. La placa Icezum Alhambra
-4. Primeros circuitos
+* [Tutorial 2: Instalación de Icestudio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!). **Versión 0.3.2**
+* [Tutorial 3: La Icezum Alhambra y otras placas con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-3:-La-Icezum-Alhambra-y-otras-placas-con-FPGAs-libres)
 
 # Ejercicios
 
@@ -33,3 +31,6 @@
 * Pantallazo de la carga
 * Entrega en github mediante pull-request
 
+## Tutorial 3 (11 Bitpoints)
+
+* 
