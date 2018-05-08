@@ -13,7 +13,10 @@
   * Lenguajes HDL
 
 * [Tutorial 2: Instalación de Icestudio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!). **Versión 0.3.2**
+
 * [Tutorial 3: La Icezum Alhambra y otras placas con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-3:-La-Icezum-Alhambra-y-otras-placas-con-FPGAs-libres)
+
+* [Tutorial 4: Mi primer circuito. Encendiendo un LED](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-4:-Mi-primer-circuito.-Encendiendo-un-led)
 
 # Ejercicios
 
