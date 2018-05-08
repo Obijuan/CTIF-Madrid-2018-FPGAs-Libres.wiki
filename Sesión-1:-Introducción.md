@@ -1,9 +1,9 @@
 1. [Electrónica digital para todos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-1:-Electr%C3%B3nica-digital-para-todos)
 
-* La importancia de la electrónica digital
-* Sociedad digital: todo son números
-* Ingeniero software vs Ingeniero hardware
-* Pensamiento software vs pensamiento hardware
+  * La importancia de la electrónica digital
+  * Sociedad digital: todo son números
+  * Ingeniero software vs Ingeniero hardware
+  * Pensamiento software vs pensamiento hardware
 
 
 
