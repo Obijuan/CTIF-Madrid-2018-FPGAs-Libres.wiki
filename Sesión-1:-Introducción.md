@@ -26,4 +26,10 @@
 * Subir pantallazos de los niveles 1, 2 y 3 superados
 * Entrega de los ejercicios mediante pull-request en github
 
+## Tutorial 2 (6 Bitpoints)
+
+* Instalar Icestudio
+* Cargar en la placa el ejemplo 01.LEDON
+* Pantallazo de la carga
+* Entrega en github mediante pull-request
 
