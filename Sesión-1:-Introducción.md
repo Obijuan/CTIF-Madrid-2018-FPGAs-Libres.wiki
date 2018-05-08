@@ -33,4 +33,11 @@
 
 ## Tutorial 3 (11 Bitpoints)
 
-* 
+* Ejercicio 1 (3 Bitpoints). Instalar Kicad. Bajarse el repositorio de la Icezum Alhambra y abrir el proyecto en Kicad. Sacar dos pantallazos, uno de una parte del esquema, y otro del PCB o del modelo 3D. Entrega por github
+
+* Ejercicio 2:(3 Bitpoints): Instalar Freecad. Elegir un componente de la Icezum Alhambra y bajarse su archivo fuente en Freecad. Abrirlo y sacar 1 pantallazo. Entregar por Github
+
+* Ejercicio 3:(3 Bitpoints): Seleccionar alguno de los accesorios 3D de la Icezum Alhambra, imprimirlo en 3D y sacar una foto. Entregas de github
+
+* Ejercicio 4: (3 Bitpoints): Ejercicio libre. Premiar la creatividad. Entregar por github
+
