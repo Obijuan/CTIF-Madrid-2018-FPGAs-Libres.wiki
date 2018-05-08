@@ -50,7 +50,7 @@
 
 * **Ejercicio 2** (3 Bitpoints): Hacer un circuito que encienda los **LEDs 0** y **7**. Sacar 1 pantallazo con el circuito en Icestudio y una foto de la placa con el circuito cargado. Entregar por github
 
-* **Ejercicio 3** (2 Bitpoint): Conectar una pila (o power bank) para que la placa esté en modo autónomo. Sacar 1 foto. Entregar por github
+* **Ejercicio 3** (2 Bitpoint): Conectar una **pila** (o power bank) para que la placa esté en modo autónomo. Sacar 1 foto. Entregar por github
 
 * **Ejercicio 4**: (Hasta 3 Bitpoints): Ejercicio Libre. Premiar la creatividad. Entregar por github
 
