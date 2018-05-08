@@ -4,10 +4,12 @@
   * Sociedad digital: todo son números
   * Ingeniero software vs Ingeniero hardware
   * Pensamiento software vs pensamiento hardware
+  * Niveles
+  * Construyendo circuitos digitales
+  * FPGAs
+  * FPGAs libres
+  * Lenguajes HDL
 
-
-
-1. Electrónica digital
 2. Instalación Icestudio
 3. La placa Icezum Alhambra
 4. Primeros circuitos
