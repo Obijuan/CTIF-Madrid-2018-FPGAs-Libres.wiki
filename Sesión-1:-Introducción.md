@@ -16,4 +16,4 @@ En esta primera parte del curso utilizaremos los **tutoriales de la Academia JED
 3. La placa Icezum Alhambra
 4. Primeros circuitos
 
-
+# Ejercicios
