@@ -17,3 +17,11 @@
 4. Primeros circuitos
 
 # Ejercicios
+
+## Tutorial 1 (4 bitpoints)
+
+* Crear una cuenta en [github](https://github.com/Obijuan)
+* Instalarse el circuit scramble en el móvil / tablet
+* Subir pantallazos de los niveles 1, 2 y 3 superados
+
+
