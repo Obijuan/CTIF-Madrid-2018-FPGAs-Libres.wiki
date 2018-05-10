@@ -56,4 +56,6 @@ alternativamente los LEDs 3 y 4 a la velocidad de 4 veces por segundo. Los leds 
 parpadean a la vez, una vez por segundo y los leds 7 y 6 lo hacen también una vez por
 segundo pero alternativamente con los leds 0 y 1
 
+* **Ejercicio 3** (Total **3 Bitpoints**): Hacer el circuito indicado en el enunciado de la colección, probarlo en la placa y obtener su tabla de verdad
+
 * **Ejercicio 3** (**2 Bitpoints**). Ejercicio Libre. Premiar la creatividad
