@@ -13,6 +13,8 @@ sudo apt install xclip
 
 * [Tutorial 7: Manipulando bits. Puerta NOT](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-7:-Manipulando-bits.-Puerta-NOT)
 
+* [Tutorial 8: Pines y LEDs externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
+
 # Ejercicios
 
 ## Tutorial 5 (9 Bitpoints)
