@@ -29,4 +29,18 @@ crear un circuito ni tirar cables)
 
 ## Tutorial 6 (11 Bitpoints)
 
+* **Ejercicio 1**: Hacer un circuito digital que haga parpadear los
+LEDs 0 y 7 a la vez, a la velocidad de un parpadeo por segundo
+
+* **Ejercicio 2**: Hacer un circuito digital en el que los LEDs pares
+de la icezum Alhambra parpadeen a una velocidad de 4Hz y los impares a 1Hz
+
+* **Ejercicio 3** (Total **3 Bitpoints**): Hacer un circuito digital en el que los 4 LEDs pares 
+de la icezum alhambra parpadeen cada uno a una velocidad, según esta tabla:
+  * LED 6: 10Hz
+  * LED 4: 7Hz
+  * LED 2: 4Hz
+  * LED 0: 1hZ
+
+* **Ejercicio 4** (**2 Bitpoints**). Ejercicio Libre. Premiar la creatividad
 
