@@ -46,3 +46,14 @@ de la icezum alhambra parpadeen cada uno a una velocidad, según esta tabla:
 
 * **Ejercicio 4**: Ejercicio Libre. Premiar la creatividad
 
+## Tutorial 7 (11 Bitpoints) 
+
+* **Ejercicio 1** (Total **3 Bitpoints**): Hacer un circuito digital que haga parpadear
+alternativamente los LEDs pares y los impares a una velocidad de una vez por segundo
+
+* **Ejercicio 2** (Total **3 Bitpoints**): Hacer un circuito digital que haga parpadear
+alternativamente los LEDs 3 y 4 a la velocidad de 4 veces por segundo. Los leds 0 y 1 
+parpadean a la vez, una vez por segundo y los leds 7 y 6 lo hacen también una vez por
+segundo pero alternativamente con los leds 0 y 1
+
+* **Ejercicio 3** (**2 Bitpoints**). Ejercicio Libre. Premiar la creatividad
