@@ -61,3 +61,18 @@ segundo pero alternativamente con los leds 0 y 1
 * **Ejercicio 3** (Total **3 Bitpoints**): Hacer el circuito indicado en el enunciado de la colección, probarlo en la placa y obtener su tabla de verdad
 
 * **Ejercicio 3** (**2 Bitpoints**). Ejercicio Libre. Premiar la creatividad
+
+## Tutorial 8 (18 Bitpoints)
+
+* **Ejercicio 1** (Total **3 Bitpoints**): Hacer un circuito digital que haga parpadear
+alternativamente dos LEDs externos, conectados en una protoboard, a la velocidad de 2Hz
+
+* **Ejercicio 2** (Total **4 Bitpoints**): Hacer un circuito digital para que los dos ojos de Franky 
+parpadeen a la vez, a la velocidad de 4Hz. Es necesario construir a **Franky**
+
+* **Ejercicio 3** (Total **8 Bitpoints**): Montar al menos una **PCBprint** con un led y conectarlo a la
+Icezum Alhambra. Hacer que parpadee a la frecuencia de 1Hz. Se concecerán bitpoints extras por
+montar y poner más de un PCBprint (hasta un máximo de 5 PCBprints). Si has puesto más de 1 LED, 
+dividirlos en dos grupos y hacer que parpadeen alternativamente a 1Hz
+
+* **Ejercicio 4** (**3 Bitpoints**). Ejercicio Libre. Premiar la creatividad
