@@ -7,12 +7,11 @@
 * [Tutorial 6: Bombeando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-6:-Bombeando-bits)
   * Instalar **Xclip** en Linux para poder hacer "copy & paste" de circuitos  
 
-* [Tutorial 7: Manipulando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-7:-Manipulando-bits.-Puerta-NOT)
-
-
 ```
 sudo apt install xclip
 ```
+
+* [Tutorial 7: Manipulando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-7:-Manipulando-bits.-Puerta-NOT)
 
 # Ejercicios
 
