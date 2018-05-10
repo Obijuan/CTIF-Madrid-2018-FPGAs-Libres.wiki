@@ -11,7 +11,7 @@
 sudo apt install xclip
 ```
 
-* [Tutorial 7: Manipulando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-7:-Manipulando-bits.-Puerta-NOT)
+* [Tutorial 7: Manipulando bits. Puerta NOT](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-7:-Manipulando-bits.-Puerta-NOT)
 
 # Ejercicios
 
