@@ -1,6 +1,8 @@
 * Cómo va el [Ranking en la academia Jedi](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki#academia-jedi-de-hardware)
 
 * [Tutorial 5: Colecciones en Icestudio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-5:-Colecciones-en-Icestudio)
+  * Cómo poner comentarios usando Markdown
+  * Ejemplo en la wiki de Github
 
 * [Tutorial 6: Bombeando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-6:-Bombeando-bits)
   * Instalar **Xclip** en Linux para poder hacer "copy & paste" de circuitos  
@@ -8,8 +10,6 @@
 ```
 sudo apt install xclip
 ```
-
-
 
 # Ejercicios
 
@@ -26,5 +26,7 @@ Makespace Madrid](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespa
 crear un circuito ni tirar cables)
 
 * **Ejercicio 4** (**2 Bitpoints**). Ejercicio Libre. Premiar la creatividad
+
+## Tutorial 6 (11 Bitpoints)
 
 
