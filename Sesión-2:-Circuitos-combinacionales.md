@@ -2,6 +2,8 @@
 
 * [Tutorial 5: Colecciones en Icestudio](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-5:-Colecciones-en-Icestudio)
 
+* [Tutorial 6: Bombeando bits](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-6:-Bombeando-bits)
+
 # Ejercicios
 
 ## Tutorial 5 (9 Bitpoints)
