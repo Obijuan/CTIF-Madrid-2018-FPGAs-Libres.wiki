@@ -8,10 +8,11 @@
 
 * [Tutorial 10: Manejando servos: Servobit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit) 
 
-* Código verilog
+* **Código verilog**
   * Ejemplo de encender un led con un pulsador en verilog. Primero bloques. Luego verilog
   * Ejemplo de encender dos leds con dos pulsadores en Verilog. Hacerlo con 2 bloques verilog y luego con uno sólo
   * Ejemplo de añadir una puerta inversora. Primero en bloques. Luego en verilog
+  * Ejercicio: Hacer el ejemplo de los LEDs alternantes con pulsador, pero en verilog. Primero mostrar el ejemplo en bloques y luego pasarlo a Verilog
 
 
 
