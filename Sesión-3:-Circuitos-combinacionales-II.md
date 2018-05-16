@@ -16,6 +16,9 @@
 
 * [Tutorial 11: Puerta AND](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-11:-Puerta-AND.-Habilitando-circuitos)
 
+* **Código Verilog**:
+  * Tabla de verdad con interrutores y LEDs. Primero con circuito en bloques. Luego en verilog sustituyendo a la And
+
 * [Tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos)
 
 * [Tutorial 13: Periféricos: LEDs y Zumbadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-13:-Perif%C3%A9ricos:-Leds-externos-y-zumbadores)
