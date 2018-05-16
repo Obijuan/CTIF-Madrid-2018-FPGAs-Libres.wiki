@@ -1,4 +1,10 @@
 * Cómo va el [Ranking en la academia Jedi](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki#academia-jedi-de-hardware)
 
-* Pines de salida
+* Instalar la colección: [Academia-Jedi-HW-18.zip](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-18/Collection/Academia-Jedi-HW-18.zip)
 
+* [Pines de salida](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
+ 
+
+# Ejercicios
+
+## Tutorial 9 (9 Bitpoints)
