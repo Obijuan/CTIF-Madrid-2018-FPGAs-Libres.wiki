@@ -10,6 +10,9 @@
 
 * Código verilog
   * Ejemplo de encender un led con un pulsador en verilog. Primero bloques. Luego verilog
+  * Ejemplo de encender dos leds con dos pulsadores en Verilog. Hacerlo con 2 bloques verilog y luego con uno sólo
+  * Ejemplo de añadir una puerta inversora. Primero en bloques. Luego en verilog
+
 
 
 # Ejercicios
