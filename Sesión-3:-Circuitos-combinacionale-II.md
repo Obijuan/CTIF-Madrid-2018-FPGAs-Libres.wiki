@@ -5,7 +5,8 @@
 * [Tutorial 8: Pines de salida](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
 
 * [Tutorial 9: Pulsadores y entradas](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-9:-Pulsadores-y-entradas)
- 
+
+* [Tutorial 10: Manejando servos: Servobit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit) 
 
 # Ejercicios
 
@@ -63,3 +64,5 @@ dos pulsadores, y montar un mini-pinball
 [![Click to see the youtube video](http://img.youtube.com/vi/vmIwpy2r_V8/0.jpg)](https://www.youtube.com/watch?v=vmIwpy2r_V8)
 
 * **Ejercicio 4** (**3 Bitpoints**). Ejercicio Libre. Premiar la creatividad. **Entregar** por redes sociales o github: Pantallazos, enlaces, vídeos, etc...
+
+
