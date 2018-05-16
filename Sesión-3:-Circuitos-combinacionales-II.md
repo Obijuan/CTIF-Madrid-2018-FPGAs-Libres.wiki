@@ -8,6 +8,10 @@
 
 * [Tutorial 10: Manejando servos: Servobit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit) 
 
+* Código verilog
+  * Ejemplo de encender un led con un pulsador en verilog. Primero bloques. Luego verilog
+
+
 # Ejercicios
 
 ## Tutorial 8 (18 Bitpoints)
