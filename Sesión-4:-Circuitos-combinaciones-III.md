@@ -73,7 +73,7 @@ end
   * **Fase 1**: Circuito con puertas lógicas
   * **Fase 2**: Circuito con bloque verilog
 
-
+* [Tutorial 18: Bloques con parámetros](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros)
 
 # Ejercicios
 
