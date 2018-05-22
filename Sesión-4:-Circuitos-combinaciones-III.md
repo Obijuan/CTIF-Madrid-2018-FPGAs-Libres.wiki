@@ -4,6 +4,8 @@
 
 * [Tutorial 13: Periféricos: LEDs y Zumbadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-13:-Perif%C3%A9ricos:-Leds-externos-y-zumbadores)
 
+* [Tutorial 14: Mezclando circuitos: Multiplexor](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-14:-Mezclando-circuitos:-Multiplexor)
+
 # Ejercicios
 
 ## Tutorial 11 (14 Bitpoints)
