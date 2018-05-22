@@ -23,6 +23,23 @@ assign out = temp & ena;
 
 ```
 
+  * Multiplexor 2:1 usando bloques always
+
+```verilog
+reg out;
+
+always @(*) begin
+
+  case (sel)
+    0 : out = i0;
+    1 : out = i1;
+    default: out = i0;
+  endcase;
+
+end
+```
+
+  * **Ejercicio**: Añadir la puerta AND de habilitación
 
 
 # Ejercicios
