@@ -29,7 +29,7 @@ posición deben permanecer encendidos
 
 * **Ejercicio 4** (**3 Bitpoints**). Ejercicio Libre. Premiar la creatividad
 
-# Tutorial 13 (18 BitPoints)
+## Tutorial 13 (18 BitPoints)
 
 * **Ejercicio 1** (Total **5 Bitpoints**): Utilizar un interruptor externo para mover el cuello
 de Franky de un lado a otro. Al apretar un pulsador externo sus ojos parpadearán a 
