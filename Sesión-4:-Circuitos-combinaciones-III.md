@@ -6,6 +6,12 @@
 
 * [Tutorial 14: Mezclando circuitos: Multiplexor](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-14:-Mezclando-circuitos:-Multiplexor)
 
+  * Mutiplexor en Verilog, con assign
+
+```verilog
+assign out = (sel==1) ? i1 : i0;
+```
+
 # Ejercicios
 
 ## Tutorial 11 (14 Bitpoints)
