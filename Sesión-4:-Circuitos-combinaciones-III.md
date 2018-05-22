@@ -6,11 +6,13 @@
 
 * [Tutorial 14: Mezclando circuitos: Multiplexor](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-14:-Mezclando-circuitos:-Multiplexor)
 
-  * Mutiplexor en Verilog, con assign
+  * Mutiplexor en Verilog, con assign. Ejemplo LEDs parpadeando a dos frecuencias. Selección mediante interruptor
 
 ```verilog
 assign out = (sel==1) ? i1 : i0;
 ```
+
+  * Ejemplo: Mismo circuito añadiendo puerta AND de habilitación, en Verilog
 
 # Ejercicios
 
