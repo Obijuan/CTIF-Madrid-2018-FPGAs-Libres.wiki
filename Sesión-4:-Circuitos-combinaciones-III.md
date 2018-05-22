@@ -75,6 +75,8 @@ end
 
 * [Tutorial 18: Bloques con parámetros](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros)
 
+  * Ejercicio: Órgano de 3 ó 4 notas
+
 # Ejercicios
 
 ## Tutorial 11 (14 Bitpoints)
@@ -129,3 +131,5 @@ en paralelo, cada uno conectado a un pulsador externo. Las notas que se emitirá
 [![Click to see the youtube video](http://img.youtube.com/vi/-bWKSGTS_sQ/0.jpg)](https://www.youtube.com/watch?v=-bWKSGTS_sQ)
 
 * **Ejercicio 4** (**3 Bitpoints**). Ejercicio Libre. Premiar la creatividad
+
+
