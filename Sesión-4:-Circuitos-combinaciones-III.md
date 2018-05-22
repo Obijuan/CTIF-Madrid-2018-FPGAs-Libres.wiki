@@ -56,6 +56,8 @@ end
 
   * **Ejercicio**: Añadir la puerta AND de habilitación
 
+* [Tutorial 17: Puertas OR](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-17:-Puertas-l%C3%B3gicas:-OR)
+
 
 # Ejercicios
 
