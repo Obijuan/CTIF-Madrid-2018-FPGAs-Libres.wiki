@@ -69,6 +69,12 @@ end
   * **Fase 1**: Hacer el circuito usando puertas lógicas
   * **Fase 2**: Hacer el circuito con un bloque verilog
 
+* Modificar el ejercicio anterior para permitir que la caja fuerte se abra con 2 código: 101 y 111
+  * **Fase 1**: Circuito con puertas lógicas
+  * **Fase 2**: Circuito con bloque verilog
+
+
+
 # Ejercicios
 
 ## Tutorial 11 (14 Bitpoints)
