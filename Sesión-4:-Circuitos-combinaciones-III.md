@@ -58,6 +58,16 @@ end
 
 * [Tutorial 17: Puertas OR](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-17:-Puertas-l%C3%B3gicas:-OR)
 
+  * Ejemplo de puerta OR en Verilog
+
+* Resumen puertas lógicas en Verilog:
+  * AND:  &
+  * OR:   |
+  * NOT:  ~
+
+* Ejercicio: Apertura de una caja fuerte cuando la combinación es 101. Usar tres interruptores y un pulsador para apertura:
+  * **Fase 1**: Hacer el circuito usando puertas lógicas
+  * **Fase 2**: Hacer el circuito con un bloque verilog
 
 # Ejercicios
 
