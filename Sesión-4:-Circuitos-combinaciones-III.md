@@ -39,6 +39,21 @@ always @(*) begin
 end
 ```
 
+  * Multiplexor usando bloque Always y la instrucción if
+
+```verilog
+reg out;
+
+always @(*) begin
+
+  if (sel==0)
+     out = i0;
+  else
+     out = i1;
+
+end
+```
+
   * **Ejercicio**: Añadir la puerta AND de habilitación
 
 
