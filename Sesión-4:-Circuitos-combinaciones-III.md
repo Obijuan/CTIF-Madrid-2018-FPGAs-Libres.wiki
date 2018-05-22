@@ -12,7 +12,18 @@
 assign out = (sel==1) ? i1 : i0;
 ```
 
-  * Ejemplo: Mismo circuito añadiendo puerta AND de habilitación, en Verilog
+  * **Ejemplo**: Mismo circuito añadiendo puerta AND de habilitación, en Verilog. Todo en el mismo bloque código
+
+```verilog
+wire temp;
+
+assign temp = (sel==1) ? i1 : i0;
+
+assign out = temp & ena;
+
+```
+
+
 
 # Ejercicios
 
