@@ -6,6 +6,8 @@
 
 * [Tutorial 19: Circuitos combinacionales mediante tabla de verdad](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-19:-Circuitos-combinacionales)
 
+* Usando Buses
+
 TODO
 
 # Ejercicios
