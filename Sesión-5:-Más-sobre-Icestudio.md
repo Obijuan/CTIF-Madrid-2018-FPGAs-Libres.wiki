@@ -2,7 +2,7 @@
 
 * Instalar [Icestudio 0.3.3-beta](https://github.com/FPGAwars/icestudio/releases/tag/v0.3.3-beta)
 
-* TODO: ¿Colección?
+* Instalar la colección: [Academia-Jedi-HW-19.zip](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-19/Coleccion/Academia-Jedi-HW-19.zip)
 
 * [Tutorial 19: Circuitos combinacionales mediante tabla de verdad](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-19:-Circuitos-combinacionales)
 
