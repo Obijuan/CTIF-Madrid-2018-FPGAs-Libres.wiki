@@ -61,3 +61,31 @@ el mismo sentido
 
 * **Ejercicio 4** (**5 Bitpoints**). Ejercicio Libre. Premiar la creatividad
 
+## Tutorial 16: Sensores de infrarrojos (25 Bitpoints)
+
+* **Ejercicio 1** (Total **5 Bitpoints**): Alarma activada por sensor IR
+
+Diseñar un circuito digital que haga sonar una **alarma** mientras el **sensor de 
+infrarrojos** esté detectando un objeto. La alarma sonará por un **zumbador**, y estará  
+compuesta por **dos tonos** de **1Khz** y **2Khz**, alternados a la frecuencia de **2Hz**
+
+Cuando el sensor no detecta objetos, la alarma estará callada
+
+
+* **Ejercicio 2** (Total **5 Bitpoints**): Barrera automática
+
+Diseñar un circuito digital que suba una **barrera** cuando el **sensor de IR** detecta la  
+presencia de un coche. Se cierra cuando no se detecta nada. El circuito todavía no 
+temporiza nada, ni almacena información. Simplemente sube o baja la barrera en función
+del estado del sensor IR
+
+
+* **Ejercicio 3** (Total **10 Bitpoints**): **Icebot Policia**
+
+Hacer un circuito digital para que el robot icebot **siga a un objeto**. Utilizará **dos  
+sensores IR** colocados en su parte delantera. Siempre que el icebot esté en movimiento  
+se activará una **sirena acústina** y otra **luminosa**. La sirena es la misma que la del 
+ejercicio 1. La luminosa está formada por **dos LEDs** que parpadean anternativamente a  
+la misma frecuecia que la acústica (2Hz)
+
+* **Ejercicio 4** (**5 Bitpoints**). Ejercicio Libre. Premiar la creatividad
