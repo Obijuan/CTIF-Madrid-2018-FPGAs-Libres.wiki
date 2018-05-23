@@ -1,5 +1,11 @@
 * Cómo va el [Ranking en la academia Jedi](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki#academia-jedi-de-hardware)
 
+* Instalar [Icestudio 0.3.3-beta](https://github.com/FPGAwars/icestudio/releases/tag/v0.3.3-beta)
+
+* TODO: ¿Colección?
+
+* [Tutorial 19: Circuitos combinacionales mediante tabla de verdad](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-19:-Circuitos-combinacionales)
+
 # Ejercicios
 
 ## Tutorial 14 (14 Bitpoints)
