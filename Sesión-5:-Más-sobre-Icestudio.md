@@ -61,7 +61,7 @@ el mismo sentido
 
 * **Ejercicio 4** (**5 Bitpoints**). Ejercicio Libre. Premiar la creatividad
 
-## Tutorial 16: Sensores de infrarrojos (25 Bitpoints)
+## Tutorial 16
 
 * **Ejercicio 1** (Total **5 Bitpoints**): Alarma activada por sensor IR
 
