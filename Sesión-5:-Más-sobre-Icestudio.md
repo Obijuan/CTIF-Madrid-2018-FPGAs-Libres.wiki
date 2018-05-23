@@ -10,6 +10,11 @@
   * **Ejemplo 1**: Número de 4 bits (15) conectado a 4 LEDs. Colección makespace
   * **Ejemplo 2**: Número paramétrico, de 4 bits
   * **Ejemplo 3**: Número paramétrico de 8 bits, conectado a los 8 LEDs
+  * Enviar diferentes valores en hexadecimal, binacio, decimal...
+  * **Ejemplo 4**: Sacando números constantes en Verilog: Crear bloque código con el número a sacar
+```verilog
+assign k = 8'hFF;
+```
 
 
 TODO
