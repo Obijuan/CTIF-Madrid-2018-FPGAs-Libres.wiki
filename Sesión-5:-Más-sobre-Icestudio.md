@@ -7,6 +7,9 @@
 * [Tutorial 19: Circuitos combinacionales mediante tabla de verdad](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-19:-Circuitos-combinacionales)
 
 * Usando Buses
+  * Ejemplo 1: Número de 4 bits (15) conectado a 4 LEDs. Colección makespace
+  * Ejemplo 2: Número paramétrico, de 4 bits
+
 
 TODO
 
