@@ -24,7 +24,12 @@ assign k = 8'hFF;
   * Copiar carpeta Academia-Jedi-HW-19 a otra nueva, y renombrar: mis_pruebas
   * Ir a Herramientas/colecciones/Reload
   * Seleccionar la nueva colección: Seleccionar/Colección/mis_pruebas
-  * Ejemplo 1: Modificación rápida de la puerta AND 
+  * **Ejemplo 1**: Modificación rápida de la puerta AND 
+    * Abrimos la puerta AND desde: Archivo/Bloques/Comb/puertas/and
+    * Modificamos la puerta AND: Añadimos comentarios en Verilog, o bloques de texto
+    * Guardamos. ¡Importante! Ir al directorio collection/blocks/Comb/puertas. Guardarlo como mi_and.ice
+    * Recargar la coleccion: herramietas/colecciones/Reload
+    * Crear documento nuevo: Cargar la nueva AND!!!
 
 TODO
 
