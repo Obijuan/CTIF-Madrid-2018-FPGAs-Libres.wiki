@@ -41,6 +41,8 @@ assign k = 8'hFF;
   * **Ejemplo 2**: Crear una AND nueva
     * Editamos la and que tenemos abierta y la guardamos con otro nombre: **mi_and2.ice**
     * Recargamos la colección
+  * **Ejemplo 3**: Creando un menú nuevo: Nos vamos a la carpeta blocks de mis_pruebas y creamos una carpeta nueva: Mi_Menu
+    * Dentro de Mi_Menú guardamos mi_and3.ice (por ejemplo)
 
 TODO
 
