@@ -63,6 +63,12 @@ assign k = 8'hFF;
     * Cargamos la imagen en las propiedades del proyecto de mi puerta AND
     * Guardamos como MI_and5.ice y recargamos
   * **Ejemplo 7**: Creando un componente nuevo desde cero: Sticker: Bloque sin entradas ni salidas
+    * Paso 1: Creamos nuestro icono con Inkscape (o nos bajamos uno de internet y lo editamos)
+    * Paso 2: Creamos un documento nuevo en Icestudio
+    * paso 3: En las propiedades ponenos los datos: nombre, descripción, fichero SVG
+    * Paso 4: Opcionalmente ponemos bloques de texto dentro del componente
+    * Paso 5: Guardamos el bloque en la coleccion (en la carpeta que queramos)
+    * Paso 6: Recargamos colección
 
 
 TODO
