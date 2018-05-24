@@ -69,6 +69,11 @@ assign k = 8'hFF;
     * Paso 4: Opcionalmente ponemos bloques de texto dentro del componente
     * Paso 5: Guardamos el bloque en la coleccion (en la carpeta que queramos)
     * Paso 6: Recargamos colección
+  * **Ejemplo 8**: Creando un ejemplo
+    * Abrimos documento nuevo en Icestudio
+    * Creamos un circuito de ejemplo, o simplemente colocamos bloques
+    * Lo grabamos en la colección dentro de la carpeta examples
+    * Recargamos
 
 
 TODO
