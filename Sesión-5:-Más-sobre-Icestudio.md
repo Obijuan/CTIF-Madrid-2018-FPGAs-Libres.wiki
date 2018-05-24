@@ -62,6 +62,7 @@ assign k = 8'hFF;
     * Guardamos como mi_icono.svg
     * Cargamos la imagen en las propiedades del proyecto de mi puerta AND
     * Guardamos como MI_and5.ice y recargamos
+  * **Ejemplo 7**: Creando un componente nuevo desde cero: Sticker
 
 
 TODO
