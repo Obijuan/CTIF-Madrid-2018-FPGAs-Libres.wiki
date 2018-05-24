@@ -44,6 +44,8 @@ assign k = 8'hFF;
   * **Ejemplo 3**: Creando un menú nuevo: Nos vamos a la carpeta blocks de mis_pruebas y creamos una carpeta nueva: Mi_Menu
     * Dentro de Mi_Menú guardamos mi_and3.ice (por ejemplo)
     * Recargamos colecciones
+    * Nos aparece el nuevo menú con el nuevo componente
+
 
 TODO
 
