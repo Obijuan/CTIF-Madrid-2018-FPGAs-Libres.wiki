@@ -13,7 +13,8 @@
 
 * [Tutorial 19: Circuitos combinacionales mediante tabla de verdad](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-19:-Circuitos-combinacionales)
 
-* Usando Buses
+# Usando Buses
+
   * **Ejemplo 1**: Número de 4 bits (15) conectado a 4 LEDs. Colección makespace
   * **Ejemplo 2**: Número paramétrico, de 4 bits
   * **Ejemplo 3**: Número paramétrico de 8 bits, conectado a los 8 LEDs
@@ -22,7 +23,7 @@
 ```verilog
 assign k = 8'hFF;
 ```
-* Manejando colecciones
+# Manejando colecciones
   * Ir a la carpeta de las colecciones: **.icestudio/collections**
   * Echar un vistazo a la estructura. Hay dos carpetas principales
     * Blocks: Contiene los bloques de icestudio
