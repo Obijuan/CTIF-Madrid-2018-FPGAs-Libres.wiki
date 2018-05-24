@@ -27,9 +27,12 @@ assign k = 8'hFF;
   * **Ejemplo 1**: Modificación rápida de la puerta AND 
     * Abrimos la puerta AND desde: Archivo/Bloques/Comb/puertas/and
     * Modificamos la puerta AND: Añadimos comentarios en Verilog, o bloques de texto
-    * Guardamos. ¡Importante! Ir al directorio collection/blocks/Comb/puertas. Guardarlo como mi_and.ice
+    * Guardamos. ¡Importante! Ir al directorio collection/blocks/Comb/puertas. Guardarlo como **mi_and**.ice
     * Recargar la coleccion: herramietas/colecciones/Reload
     * Crear documento nuevo: Cargar la nueva AND!!!
+  * **Ejemplo 2**: Crear una AND nueva
+    * Editamos la and que tenemos abierta y la guardamos con otro nombre: **mi_and2.ice**
+    * Recargamos la colección
 
 TODO
 
