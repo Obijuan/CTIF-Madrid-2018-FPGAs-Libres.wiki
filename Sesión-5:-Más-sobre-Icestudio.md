@@ -55,6 +55,11 @@ assign k = 8'hFF;
     * (En el repositorio [icestudio-block-icon](https://github.com/FPGAwars/icestudio-block-icons/wiki) de FPGAwars vamos colocando los .SVG de los iconos de los bloques que usamos)
     * Desde Editar/Información cambiamos el SVG
     * Guardamos: MI_and4.ice y recargamos coleccion
+  * **Ejemplo 6**: Creando nuestro propio SVG
+    * Arrancamos el Inkscape
+    * Creamos un icono nuevo: por ejemplo con líneas
+    * Ajustamos la hoja: File/Document Properties/Resize page to content
+    * Guardamos como mi_icono.svg
 
 
 TODO
