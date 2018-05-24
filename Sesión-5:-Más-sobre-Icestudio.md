@@ -15,7 +15,9 @@
 ```verilog
 assign k = 8'hFF;
 ```
-
+* Manejando colecciones
+  * Ir a la carpeta de las colecciones: .icestudio/collections
+  * Copiar carpeta Academia-Jedi-HW-19 a otra nueva, y renombrar: mis_pruebas
 
 TODO
 
