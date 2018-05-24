@@ -50,6 +50,11 @@ assign k = 8'hFF;
     * Vamos a la opcion: Editar/Información del proyecto
     * Cambiamos la información que hay: nombre del componente, información, etc...
     * Guardamos como mi_and3.ice y recargamos la colección
+  * **Ejemplo 5**: Modificando la imagen SVG
+    * Bajamos un fichero .SVG cualquiera de internet
+    * (En el repositorio [icestudio-block-icon](https://github.com/FPGAwars/icestudio-block-icons/wiki) de FPGAwars vamos colocando los .SVG de los iconos de los bloques que usamos)
+    * Desde Editar/Información cambiamos el SVG
+    * Guardamos: MI_and4.ice y recargamos coleccion
 
 
 TODO
