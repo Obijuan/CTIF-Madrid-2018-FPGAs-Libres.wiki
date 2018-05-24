@@ -16,11 +16,15 @@
 assign k = 8'hFF;
 ```
 * Manejando colecciones
-  * Ir a la carpeta de las colecciones: .icestudio/collections
+  * Ir a la carpeta de las colecciones: **.icestudio/collections**
+  * Echar un vistazo a la estructura. Hay dos carpetas principales
+    * Blocks: Contiene los bloques de icestudio
+    * examples: Contiene los ejemplos
+  * Creamos un Enlace para acceso rápido a la carpeta de las colecciones
   * Copiar carpeta Academia-Jedi-HW-19 a otra nueva, y renombrar: mis_pruebas
   * Ir a Herramientas/colecciones/Reload
   * Seleccionar la nueva colección: Seleccionar/Colección/mis_pruebas
-  *  
+  * Ejemplo 1: Modificación rápida de la puerta AND 
 
 TODO
 
