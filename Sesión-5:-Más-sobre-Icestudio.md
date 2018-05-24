@@ -75,6 +75,7 @@ assign k = 8'hFF;
     * Lo grabamos en la colección dentro de la carpeta examples
     * Recargamos
   * **Ejemplo 9**: Creando un componente: Puerta AND de 3 entradas
+  * **Ejemplo 10**: Creando una sirena luminosa de 2 LEDs, como bloque formado por otros bloques
 
 # Ejercicios
 
