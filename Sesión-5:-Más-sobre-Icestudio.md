@@ -74,8 +74,7 @@ assign k = 8'hFF;
     * Creamos un circuito de ejemplo, o simplemente colocamos bloques
     * Lo grabamos en la colección dentro de la carpeta examples
     * Recargamos
-  * **Ejemplo 9**: Creando un componente: Sirena luminosa.
-    * Una entrada: reloj (clk). Dos salidas: LEDs
+  * **Ejemplo 9**: Creando un componente: Puerta AND de 3 entradas
 
 # Ejercicios
 
