@@ -45,6 +45,11 @@ assign k = 8'hFF;
     * Dentro de Mi_Menú guardamos mi_and3.ice (por ejemplo)
     * Recargamos colecciones
     * Nos aparece el nuevo menú con el nuevo componente
+  * **Ejemplo 4**: Modificando las propiedades de la AND
+    * Nos vamos a la ventana con la AND que estamos editando
+    * Vamos a la opcion: Editar/Información del proyecto
+    * Cambiamos la información que hay: nombre del componente, información, etc...
+    * Guardamos como mi_and3.ice y recargamos la colección
 
 
 TODO
