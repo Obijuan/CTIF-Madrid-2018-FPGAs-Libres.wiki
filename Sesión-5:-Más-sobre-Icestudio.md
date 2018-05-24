@@ -18,6 +18,9 @@ assign k = 8'hFF;
 * Manejando colecciones
   * Ir a la carpeta de las colecciones: .icestudio/collections
   * Copiar carpeta Academia-Jedi-HW-19 a otra nueva, y renombrar: mis_pruebas
+  * Ir a Herramientas/colecciones/Reload
+  * Seleccionar la nueva colección: Seleccionar/Colección/mis_pruebas
+  *  
 
 TODO
 
