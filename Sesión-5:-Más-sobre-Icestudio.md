@@ -60,6 +60,8 @@ assign k = 8'hFF;
     * Creamos un icono nuevo: por ejemplo con líneas
     * Ajustamos la hoja: File/Document Properties/Resize page to content
     * Guardamos como mi_icono.svg
+    * Cargamos la imagen en las propiedades del proyecto de mi puerta AND
+    * Guardamos como MI_and5.ice y recargamos
 
 
 TODO
