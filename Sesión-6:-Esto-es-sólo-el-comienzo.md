@@ -8,7 +8,7 @@
 * Comunicaciones serie
 * Entradas analógicas
 * Controlador VGA
-* Soft-processors: Simples, Microbio
+* Soft-processors: Simplez, Microbio
 
 # Ejercicios
 
