@@ -2,6 +2,14 @@
 
 * Cómo va el [Ranking en la academia Jedi](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki#academia-jedi-de-hardware)
 
+# TODO
+
+* Biestables con Set y Reset
+* Comunicaciones serie
+* Entradas analógicas
+* Controlador VGA
+* Soft-processors: Simples, Microbio
+
 # Ejercicios
 
 ## Tutorial 17 (20 Bitpoints)
