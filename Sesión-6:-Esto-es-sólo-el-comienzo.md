@@ -21,4 +21,34 @@ un **pulsador** para **disparo manual**. Al pulsarlo realizará los mismos dispa
 
 * **Ejercicio 17.4** (**5 Bitpoints**). Ejercicio Libre. Premiar la creatividad
 
+## Tutorial 18 (20 Bitpoints)
 
+* **Ejercicio 1** (Total **5 Bitpoints**): Notas DO-RE-MI-FA
+
+  * El enunciado está en [este apartado](#ejercicio-1-tocar-las-notas-doremifa-con-dos-switches)
+
+* **Ejercicio 2** (Total **5 Bitpoints**): Movimiento de un Servo con ángulos pequeño y grande
+
+  * El enunciado está en [este apartado](#ejercicio-2-movimiento-de-un-servo-con-%C3%A1ngulos-peque%C3%B1o-y-grande)
+
+* **Ejercicio 3** (Total **5 Bitpoints**): Servo con dos velocidades en cada sentido
+
+  * El enunciado está en [este apartado](#ejercicio-3-servo-con-dos-velocidades-en-cada-sentido)
+
+* **Ejercicio 4** (**5 Bitpoints**). Ejercicio Libre. Premiar la creatividad
+
+## Tutorial 19 (20 Bitpoints)
+
+* **Ejercicio 1** (Total **5 Bitpoints**): Franky en modo defensivo
+
+Diseñar un **circuito combinacional**, de dos entradas y una salida, mediante su **tabla de verdad**, para controlar la posición del cuello de Franky con dos **sensores de infrarrojos**: izquierdo y derecho. Cuando ningún sensor esté activado, o sólo lo esté el izquierdo, Franky mirará hacia la izquierda. Cuando el sensor derecho está activado, o ambos (izquierdo y derecho), Franky mirará hacia la derecha
+
+* **Ejercicio 2** (Total **5 Bitpoints**): Apertura de caja fuerte
+
+Diseñar un **circuito combinacional**, mediante su **tabla de verdad**, para abrir la puerta de una caja fuerte cuando se introducen los códigos correctos. Se usarán 3 interruptores externos para introducir la clave. Cuando esta clave sea **101** ó **011** se moverá un servo a la otra posición, simulando la apertura de la caja
+
+* **Ejercicio 3** (Total **5 Bitpoints**): Detector de paridad de 4 bits
+
+Diseñar un **circuito combinacional** de **4 bits de entrada** y uno de salida, usando su tabla de verdad, capaz de detectar si el número de 1's en sus entradas es **par**. En ese caso, se encenderá el LED conectado a su salida. Si el número es impar, se apagará. Este tipo de circuitos se llaman **detectores de paridad**, y se usan mucho en comunicaciones para comprobar la integridad de la información recibida. La entrada **0000** tiene **paridad par** (0 es par).
+
+* **Ejercicio 4** (**5 Bitpoints**). Ejercicio Libre. Premiar la creatividad
