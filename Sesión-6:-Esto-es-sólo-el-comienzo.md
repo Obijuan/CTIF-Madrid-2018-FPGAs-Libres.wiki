@@ -12,7 +12,6 @@
 
 # TODO
 
-* Biestables con Set y Reset
 * Comunicaciones serie
 * Entradas analógicas
 * Controlador VGA
