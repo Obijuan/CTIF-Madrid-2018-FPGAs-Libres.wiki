@@ -2,7 +2,7 @@
 
 * Cómo va el [Ranking en la academia Jedi](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki#academia-jedi-de-hardware)
 
-# Icestudio 0.3.3
+# Icestudio 0.3.3-beta
 
 * Hoy nos visitará Jesús Arroyo, en la segunda parte de la clase
 * Instalar [Icestudio 0.3.3-beta](https://github.com/FPGAwars/icestudio/releases/tag/v0.3.3-beta)
