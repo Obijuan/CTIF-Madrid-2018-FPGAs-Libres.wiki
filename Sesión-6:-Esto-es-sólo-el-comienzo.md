@@ -32,6 +32,8 @@ always @(posedge clk)
     q<=0;
 ```
 
+* **Ejercicio**: Modificar biestable para que esté inicializado a 1 en vez de 0. Con set se pone a 0 y con rst a su estado inicial: 1
+
 # TODO
 
 * Comunicaciones serie
