@@ -2,6 +2,14 @@
 
 * Cómo va el [Ranking en la academia Jedi](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki#academia-jedi-de-hardware)
 
+# Biestables (Set y Reset)
+
+* Circuito secuencial más sencillo. Tienen memoria. ¡Recuerda!
+* (Nunca te metas con un biestable, porque... recuerda)
+* Los biestables con entradas de Set y Reset se usan para las **notificaciones**. Recuerdan que ha ocurrido un evento: Botón apretado, alarma disparada, ha ocurrido un error, ha llegado un carácter, un periférico ha cambiado de estado...
+
+
+
 # TODO
 
 * Biestables con Set y Reset
