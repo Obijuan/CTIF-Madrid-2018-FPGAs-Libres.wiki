@@ -11,6 +11,8 @@
   * Notificación del evento: **Botón apretado** (al menos una vez)
   * Esta notificación se quita manualmente, al apretar SW2
 * **Ejemplo 2**: Sirena luminosa activada por pulsador
+* Probar la alarma anterior con los sensores IR, y rearme con pulsador
+
 
 
 
