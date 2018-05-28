@@ -20,12 +20,6 @@
 * **Ejemplo 3**: Encender un LED al apretar el pulsador, que esté durante 3 segundos encendido y que luego se apague
 * **Ejemplo 4**: Sirena luminosa temporizada. Se activa con pulsador. Está activa durante x segundos
 
-## Temporizador
-
-
-
-
-
 # TODO
 
 * Comunicaciones serie
