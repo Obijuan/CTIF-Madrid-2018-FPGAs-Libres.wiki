@@ -20,6 +20,18 @@
 * **Ejemplo 3**: Encender un LED al apretar el pulsador, que esté durante 3 segundos encendido y que luego se apague
 * **Ejemplo 4**: Sirena luminosa temporizada. Se activa con pulsador. Está activa durante x segundos
 
+## Biestable Set-Reset en Verilog
+
+```verilog
+reg q = 0;
+
+always @(posedge clk)
+  if (set)
+    q <= 1;
+  else if (rst)
+    q<=0;
+```
+
 # TODO
 
 * Comunicaciones serie
