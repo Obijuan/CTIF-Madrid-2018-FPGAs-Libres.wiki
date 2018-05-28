@@ -10,6 +10,7 @@
 * **Ejemplo 1**: Biestable S-R conectado a pulsadores SW1 y SW2. Salida a LED
   * Notificación del evento: **Botón apretado** (al menos una vez)
   * Esta notificación se quita manualmente, al apretar SW2
+* **Ejemplo 2**: Sirena luminosa activada por pulsador
 
 
 
