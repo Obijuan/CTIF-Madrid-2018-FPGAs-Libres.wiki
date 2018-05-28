@@ -7,6 +7,12 @@
 * Circuito secuencial más sencillo. Tienen memoria. ¡Recuerda!
 * (Nunca te metas con un biestable, porque... recuerda)
 * Los biestables con entradas de Set y Reset se usan para las **notificaciones**. Recuerdan que ha ocurrido un evento: Botón apretado, alarma disparada, ha ocurrido un error, ha llegado un carácter, un periférico ha cambiado de estado...
+* **Ejemplo 1**: Biestable S-R conectado a pulsadores SW1 y SW2. Salida a LED
+  * Notificación del evento: **Botón apretado** (al menos una vez)
+  * Esta notificación se quita manualmente, al apretar SW2
+
+
+
 
 
 
