@@ -4,6 +4,8 @@
 
 # Biestables (Set y Reset)
 
+## Funcionamiento básico
+
 * Circuito secuencial más sencillo. Tienen memoria. ¡Recuerda!
 * (Nunca te metas con un biestable, porque... recuerda)
 * Los biestables con entradas de Set y Reset se usan para las **notificaciones**. Recuerdan que ha ocurrido un evento: Botón apretado, alarma disparada, ha ocurrido un error, ha llegado un carácter, un periférico ha cambiado de estado...
@@ -13,7 +15,7 @@
 * **Ejemplo 2**: Sirena luminosa activada por pulsador
 * Probar la alarma anterior con los sensores IR, y rearme con pulsador
 
-
+## Temporizador
 
 
 
