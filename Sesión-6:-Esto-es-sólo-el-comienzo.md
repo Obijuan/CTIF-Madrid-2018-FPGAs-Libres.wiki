@@ -78,9 +78,10 @@ always @(posedge clk)
 * [Información sobre Simplez](https://github.com/Obijuan/simplez-fpga/wiki)
 * **Ejemplo 14**: Simplez-top, de la colección CTIF-MadridCAP-6
 
+# Lattuino! Convierte tu Alhambra en un mini-arduino
+
 # TODO
-* Soft-processors: Simplez
-* Siente el poder de las FPGAs: Lattuino!
+
 * Realizando medidas con sigrok
 * Bibliografía!
 
