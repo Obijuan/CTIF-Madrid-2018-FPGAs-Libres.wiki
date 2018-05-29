@@ -57,7 +57,10 @@ always @(posedge clk)
 # TODO
 
 * Controlador VGA
-* Soft-processors: Simplez, Microbio
+* Soft-processors: Simplez
+* Siente el poder de las FPGAs: Lattuino!
+* Realizando medidas con sigrok
+* Bibliografía!
 
 # Ejercicios
 
