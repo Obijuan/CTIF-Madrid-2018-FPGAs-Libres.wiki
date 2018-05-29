@@ -80,6 +80,12 @@ always @(posedge clk)
 
 # Lattuino! Convierte tu Alhambra en un mini-arduino
 
+* [Lattuino en github](https://github.com/INTI-CMNB/Lattuino_IP_Core/tree/10d74d61bc24e0ba2cc1f88758146afeb41382af)
+* Desarrollado por **Savador Tropea**, de Argentina
+* Ejemplo: grabación del bitstream con iceprog
+* Ejemplo: Descarga de programas desde el Entorno de Arduino
+
+
 # TODO
 
 * Realizando medidas con sigrok
