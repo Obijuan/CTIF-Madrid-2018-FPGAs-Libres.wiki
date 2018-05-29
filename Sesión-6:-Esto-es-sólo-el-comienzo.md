@@ -43,7 +43,7 @@ always @(posedge clk)
 
 # Comunicaciones serie
 
-* Instalar algún terminal serie: Entorno Arduino, [GTKterm](https://github.com/Jeija/gtkterm) (Linux), ScriptCommunicator (Multiplataforma)
+* Instalar algún terminal serie: Entorno Arduino, [GTKterm](https://github.com/Jeija/gtkterm) (Linux), [ScriptCommunicator](https://github.com/szieke/ScriptCommunicator_serial-terminal) (Multiplataforma)
 * Desde Debian/Max/Ubuntu: **sudo apt install gtkterm**
 * El puerto serie en Linux, asociado a la Alhambra es: **/dev/ttyUSB1**
 * Trabajaremos a la velocidad de: **115200 Baudios**
