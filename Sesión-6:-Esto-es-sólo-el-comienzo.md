@@ -82,9 +82,12 @@ always @(posedge clk)
 
 * [Lattuino en github](https://github.com/INTI-CMNB/Lattuino_IP_Core/tree/10d74d61bc24e0ba2cc1f88758146afeb41382af)
 * Desarrollado por **Savador Tropea**, de Argentina
-* Ejemplo: grabación del bitstream con iceprog
-* Ejemplo: Descarga de programas desde el Entorno de Arduino
+* Grabación del bitstream con iceprog (Consola, Linux)
+* **Ejemplo 15:** Descarga de programas desde el Entorno de Arduino
 
+# Midiendo con el analizador lógico de Saleae y el software libre Sigrok
+
+* [VideoBlog 26: Probando el analizador lógico compatible Saleae con la FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA)
 
 # TODO
 
