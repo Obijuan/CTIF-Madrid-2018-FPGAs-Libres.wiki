@@ -2,6 +2,8 @@
 
 * Cómo va el [Ranking en la academia Jedi](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki#academia-jedi-de-hardware)
 
+* **Instalar colección**: CTIF-MadridCap-6.zip
+
 # Biestables (Set y Reset)
 
 ## Funcionamiento básico
