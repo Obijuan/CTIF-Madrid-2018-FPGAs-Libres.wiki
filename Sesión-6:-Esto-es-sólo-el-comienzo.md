@@ -62,7 +62,7 @@ always @(posedge clk)
 * **Ejercicio**: Hacerla parpadear a 1Hz, con el corazón
 * **Ejemplo 13**: Línea verde que se mueve por pantalla con los pulsadores SW1 y SW2
 
-
+* [Colección iPX](https://github.com/sergicuen/collection-iPxs/wiki) de **Sergio Cuenca**, de la Universidad de Alicante
 
 
 # TODO
