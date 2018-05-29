@@ -63,6 +63,12 @@ always @(posedge clk)
 * **Ejemplo 13**: Línea verde que se mueve por pantalla con los pulsadores SW1 y SW2
 
 * [Colección iPX](https://github.com/sergicuen/collection-iPxs/wiki) de **Sergio Cuenca**, de la Universidad de Alicante
+* Descargar el fichero de la colección en .zip e instalar para probar las demos
+* **BouncingBallSprintes**: Bola que rebota por la pantalla
+* **BaouncingGBallSprintes**: Bola rebotando, con gravedad
+* **ColorBarsStream**: Barras verticales de colores: Carta de juste
+* **ControlMux2Logos**: Logo de FPGAwars moviéndose en un fondo de barras de colores
+* **LogoPattern**: Logo FPGAs con fonde de Darth Vader
 
 
 # TODO
