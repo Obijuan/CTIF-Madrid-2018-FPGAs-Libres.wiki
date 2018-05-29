@@ -55,7 +55,7 @@ always @(posedge clk)
 
 # Controlador VGA
 
-
+* Información sobre el conexionado: [MonsterLED](https://github.com/Obijuan/MonsterLED/wiki)
 
 
 
