@@ -70,8 +70,7 @@ always @(posedge clk)
 * **ControlMux2Logos**: Logo de FPGAwars moviéndose en un fondo de barras de colores
 * **LogoPattern**: Logo FPGAs con fonde de Darth Vader
 * **Pop Sequence**: Movimiento del Prince-of-persia!!
-
-
+* **XMASfpga**: FPGAwars de navidad
 
 # TODO
 * Soft-processors: Simplez
