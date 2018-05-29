@@ -34,13 +34,14 @@ always @(posedge clk)
 
 * **Ejercicio**: Modificar biestable para que esté inicializado a 1 en vez de 0. Con set se pone a 0 y con rst a su estado inicial: 1
 
+# Entradas analógicas
+
 # Comunicaciones serie
 
 
 
 # TODO
 
-* Entradas analógicas
 * Controlador VGA
 * Soft-processors: Simplez, Microbio
 
