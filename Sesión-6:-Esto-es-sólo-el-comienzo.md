@@ -38,6 +38,8 @@ always @(posedge clk)
 
 # Entradas analógicas
 
+* **Ejemplo 5**: Lectura de un potenciómetro, y resultado mostrado en los LEDs
+
 # Comunicaciones serie
 
 
