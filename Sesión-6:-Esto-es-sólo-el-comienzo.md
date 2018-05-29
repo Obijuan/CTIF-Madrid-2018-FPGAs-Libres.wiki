@@ -56,6 +56,12 @@ always @(posedge clk)
 # Controlador VGA
 
 * Información sobre el conexionado: [MonsterLED](https://github.com/Obijuan/MonsterLED/wiki)
+* Realizar el conexionado
+* **Ejemplo 11**: Pantalla verde. Cargar el circuito y comprobar que la pantalla se pone verde
+* **Ejemplo 12**: Hacer parpadear la VGA manualmente, con un pulsador
+* **Ejercicio**: Hacerla parpadear a 1Hz, con el corazón
+* **Ejemplo 13**: Línea verde que se mueve por pantalla con los pulsadores SW1 y SW2
+
 
 
 
