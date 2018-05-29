@@ -39,8 +39,18 @@ always @(posedge clk)
 # Entradas analógicas
 
 * **Ejemplo 5**: Lectura de un potenciómetro, y resultado mostrado en los LEDs
+* **Ejemplo 5-2**: Mismo circuito, pero conectado a un sensor de luz (LDR)
 
 # Comunicaciones serie
+
+* Instalar algún terminal serie: Entorno Arduino, [GTKterm](https://github.com/Jeija/gtkterm) (Linux), ScriptCommunicator (Multiplataforma)
+* Desde Debian/Max/Ubuntu: **sudo apt install gtkterm**
+* El puerto serie en Linux, asociado a la Alhambra es: **/dev/ttyUSB1**
+* Trabajaremos a la velocidad de: **115200 Baudios**
+* **Ejemplo 6**: Recepción de caracteres y visualización en los LEDs
+
+
+
 
 
 
