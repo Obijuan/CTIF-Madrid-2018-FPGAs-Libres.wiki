@@ -89,6 +89,8 @@ always @(posedge clk)
 
 * [VideoBlog 26: Probando el analizador lógico compatible Saleae con la FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA)
 
+* **Ejemplo**: Corazón a 202Hz. Test: 20 k samples. 20Khz
+
 # TODO
 
 * Realizando medidas con sigrok
