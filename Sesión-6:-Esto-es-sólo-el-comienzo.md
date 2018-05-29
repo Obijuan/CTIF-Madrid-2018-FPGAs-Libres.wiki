@@ -48,15 +48,18 @@ always @(posedge clk)
 * El puerto serie en Linux, asociado a la Alhambra es: **/dev/ttyUSB1**
 * Trabajaremos a la velocidad de: **115200 Baudios**
 * **Ejemplo 6**: Recepción de caracteres y visualización en los LEDs
+* **Ejemplo 7**: Recepción y transmisión: Eco!
+* **Ejemplo 8**: Eco + cifrado (descolocando bit)
+* **Ejemplo 9**: Envío periódico de una constante
+* **Ejemplo 10**: Envío de valores del potenciómetro al PC
 
+# Controlador VGA
 
 
 
 
 
 # TODO
-
-* Controlador VGA
 * Soft-processors: Simplez
 * Siente el poder de las FPGAs: Lattuino!
 * Realizando medidas con sigrok
