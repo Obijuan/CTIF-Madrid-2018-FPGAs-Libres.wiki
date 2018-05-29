@@ -91,10 +91,10 @@ always @(posedge clk)
 
 * **Ejemplo**: Corazón a 202Hz. Test: 20 k samples. 20Khz
 
-# TODO
+# ¡Más información!
 
-* Realizando medidas con sigrok
-* Bibliografía!
+* [Tutorial de Verilog, con FPGAs libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
+* **Bibliografía**: "Digital Design, An Embedded Systems Approach Using Verilog". P. Ashenden. 2007. Es el libro de referencia de diseño digital con lenguajes hdl
 
 # Ejercicios
 
