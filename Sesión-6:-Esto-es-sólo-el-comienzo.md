@@ -72,6 +72,12 @@ always @(posedge clk)
 * **Pop Sequence**: Movimiento del Prince-of-persia!!
 * **XMASfpga**: FPGAwars de navidad
 
+# Softprocessor: Simplez!
+
+* Ejemplo de un soft-processor: un procesador descrito en Verilog y metido en la FPGA
+* [Información sobre Simplez](https://github.com/Obijuan/simplez-fpga/wiki)
+* **Ejemplo 14**: Simplez-top, de la colección CTIF-MadridCAP-6
+
 # TODO
 * Soft-processors: Simplez
 * Siente el poder de las FPGAs: Lattuino!
