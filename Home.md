@@ -22,7 +22,9 @@ Curso del [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a diseñar **sistemas digitales**  desde cero, usando la herramienta libre **Icestudio** y sintetizando los circuitos en la placa **Icezum Alhambra**, que lleva una **FPGA libre**. Se utiliza un enfoque **maker**, haciendo circuitos que integran sensores y actuadores para controlar **robots educativos**
 
 
-## Álbum de fotos
+## Fotos
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FPGAs-Libres/raw/master/wiki/ctif-foto-fpgas-libre-mayo-2018.jpg)
 
 [Álbum de fotos en google photos](https://photos.app.goo.gl/XzrDtqy1gczyV9IT2)
 
