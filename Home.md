@@ -10,7 +10,7 @@ Curso del [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 * [Acceso al curso en Aula Virtual del CTIF Madrid capital](https://aulavirtual32.educa.madrid.org/ctif.madridcapital/course/view.php?id=843)
 * **Organiza**: [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 * **LUGAR**: [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/). Calle del Limonero, 28. Metro línea 1, Valdeacederas
-* **Formador**: [Juan González Gómez](https://github.com/Obijuan)
+* **Ponentes**: [Juan González Gómez](https://github.com/Obijuan) y [Jesús Arroyo](https://github.com/Jesus89)
 * **INICIO DE ACTIVIDAD**: Martes, 08 de Mayo de 2018
 * **FIN DE ACTIVIDAD**: Martes, 29 de Mayo de 2018
 * **FECHAS/HORARIO**: 8, 10, 17, 22, 24 y 29 de febrero (Martes y jueves de 16:30 a 20:00)
